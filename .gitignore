@@ -1,0 +1,39 @@
+# Company data and documents (never commit)
+clean_data/
+Censo/
+Contract Documents/
+Plazma Furnace/
+Specifications:Info/
+Useful Research articles/
+Methods/
+Claude outputs/
+investigations/
+docs_notion/images/
+docs_notion/data/
+Hemo_Data.csv
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.pdf
+*.png
+*.jpg
+*.heic
+*.html
+
+# Old versions kept locally only
+_archive/
+
+# Python and Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Raw exports and extra environments
+raw_data/
+venv./
+venv/
